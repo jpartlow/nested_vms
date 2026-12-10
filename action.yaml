@@ -174,7 +174,7 @@ runs:
   steps:
     - name: Checkout kvm_automation_tooling module
       if: ${{ inputs.checkout == 'true' }}
-      uses: actions/checkout@v6
+      uses: actions/checkout@v7
       with:
         repository: 'jpartlow/kvm_automation_tooling'
         ref: ${{ inputs.kat_ref }}
