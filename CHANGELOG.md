@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.5.0 (2026-12-10)
+
+* Downgrade qemu-efi-aarch64 for older arm64 guests on u2604
+* Update refs for discussion of arm64 kvm support in gha
+* Drop debian-11 support
+* Echo final inventory.json pretty printed
+* Provide kvm_automation_tooling ref as an input (kat_ref)
+* Bump actions/checkout from 6 to 7
+
 ## 1.4.0 (2026-06-10)
 
 * Provide for arm64 vms using kvm_automation_tooling 2.8
